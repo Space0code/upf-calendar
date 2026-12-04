@@ -185,6 +185,29 @@
    "type": "Exam",
    "updated": "2026-09-21T16:57"
   },
+  "r-1163117913": {
+   "code": 32807,
+   "comment": "",
+   "course": "Symbolic reasoning",
+   "end": "2026-12-09T17:00",
+   "first_seen": "2026-12-04T07:48",
+   "group": "1",
+   "key": "r-1163117913",
+   "kind": "class",
+   "lecturers": [],
+   "log": [
+    {
+     "at": "2026-12-04T07:48",
+     "text": "Added"
+    }
+   ],
+   "obs": "",
+   "room": "52.219",
+   "seq": 0,
+   "start": "2026-12-09T14:30",
+   "type": "Theory",
+   "updated": "2026-12-04T07:48"
+  },
   "r-1171614459": {
    "code": 32809,
    "comment": "",
